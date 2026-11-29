@@ -24,7 +24,29 @@
         "linia wzroku i panorama",
         "aktualizacje z redzikowski.com"
       ],
-      "meta": "Windows 10 i 11"
+      "meta": "Windows 10 i 11",
+      "en": {
+        "file": "windows-en.png",
+        "title": "All of Poland *in three dimensions*",
+        "lead": "A real terrain model, GUGiK orthophotos and OpenStreetMap data combined into a multi-map with dozens of layers.",
+        "features": [
+          "3D terrain of all of Poland",
+          "GUGiK orthophotos",
+          "trails from OpenStreetMap",
+          "sun and shadows",
+          "line of sight and panorama",
+          "updates from redzikowski.com"
+        ],
+        "meta": "Windows 10 and 11",
+        "shots": [
+          {
+            "caption": "3D terrain with GUGiK orthophotos"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "en": {
+    "label": "3D atlas of Polish map layers"
+  }
 }
