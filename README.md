@@ -1,4 +1,25 @@
-# Polskie Studio Map — atlas warstw mapowych Polski 3D
+<!-- header:start -->
+<h1 align="center">Polskie Studio Map</h1>
+
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/polskie-studio-map"><img src="docs/readme/icon.png" alt="Polskie Studio Map" width="128" height="128"></a>
+</p>
+
+<p align="center">
+  <strong>Trójwymiarowy atlas Polski: rzeczywisty model terenu, ortofotomapa GUGiK i dane OpenStreetMap, z których powstaje multimapa z dziesiątkami warstw.</strong><br>
+  <em>Trójwymiarowy atlas Polski: rzeczywisty model terenu, ortofotomapa GUGiK i dane OpenStreetMap, z których powstaje multimapa z dziesiątkami warstw.</em>
+</p>
+
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/polskie-studio-map"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/polskie-studio-map?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Windows 10+" src="https://img.shields.io/badge/Windows-10%2B-0078D4">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="Polskie Studio Map – Teren 3D z ortofotomapą GUGiK (Windows)" width="860">
+</p>
+<!-- header:end -->
 
 Natywny program dla Windows (Rust, wgpu, egui): trójwymiarowy atlas Polski łączący rzeczywisty model terenu, ortofotomapę i dane OpenStreetMap z narzędziami analitycznymi — wysokością względną, polem widoczności, linią wzroku i cieniami o dowolnej porze dnia. Program powstaje jako multimapa z dziesiątkami warstw z oficjalnych źródeł; plan prac: [docs/PLAN-MULTIMAPA.md](docs/PLAN-MULTIMAPA.md).
 
