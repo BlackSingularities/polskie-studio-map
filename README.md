@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>Trójwymiarowy atlas Polski: rzeczywisty model terenu, ortofotomapa GUGiK i dane OpenStreetMap, z których powstaje multimapa z dziesiątkami warstw.</strong><br>
-  <em>Trójwymiarowy atlas Polski: rzeczywisty model terenu, ortofotomapa GUGiK i dane OpenStreetMap, z których powstaje multimapa z dziesiątkami warstw.</em>
+  <em>A 3D atlas of Poland: a real terrain model, GUGiK orthophotos and OpenStreetMap data, building up a multi-map with dozens of layers.</em>
 </p>
 
 <p align="center">
