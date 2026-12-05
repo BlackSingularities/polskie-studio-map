@@ -343,6 +343,9 @@ impl App {
                             if ui.add(theme::primary(&theme::ic(theme::icon::COFFEE, "Postaw kawę"))).clicked() {
                                 let _ = open::that("https://buycoffee.to/adamredzikowski");
                             }
+                            if ui.add(egui::Button::new("PayPal").min_size(egui::vec2(0.0, 34.0))).clicked() {
+                                let _ = open::that("https://paypal.me/AdamRedzikowski");
+                            }
                             ui.add_space(12.0);
                             ui.label(theme::kicker("Źródła danych"));
                             theme::para(ui, "Teren: NMT i NMPT GUGiK, Mapterhorn z NMT GUGiK (CC BY 4.0), zapasowo Terrarium/AWS Open Data. Zdjęcia: Sentinel-2 cloudless 2020 © EOX (CC BY-NC-SA 4.0), ortofoto: GUGiK. Nazwy: OpenFreeMap, OpenMapTiles. Szlaki i punkty: © OpenStreetMap (ODbL). Wyszukiwanie: Nominatim.");
